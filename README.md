@@ -1,10 +1,16 @@
 # atlas-039-regrader
 
-Tempo-synced delay whose repeats degrade in resolution
+**Decaying bits** · Degrade successive repeats with quantization.
+
+![Atlas 039 Decaying bits CLAP editor with Crush, Erosion, Regen and Blend controls](docs/screenshot.png)
+
+[More in Delay and echo](https://github.com/offlineartisan/gedk-atlas#delay-and-echo) · [Browse all 150 plugins](https://github.com/offlineartisan/gedk-atlas)
 
 ## Background
 
 Built from [igorski/regrader](https://github.com/igorski/regrader) (MIT) as a real-time stereo CLAP plugin (Audio Effect) with an embedded software-rendered Arcade Phosphor UI, ported to pure Rust DSP using [GEDK](https://github.com/offlineartisan/gedk).
+
+Upstream project description — Tempo-synced delay whose repeats degrade in resolution
 
 ## Download (Linux & macOS CLAP)
 
